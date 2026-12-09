@@ -1,288 +1,323 @@
-\<div align="center">
+<div align="center">
 
-\<a href="#">
-\<img src="12.gif" alt="Coding Animation" height="300px" width="450">
-\</a>
+<a href="#">
+<img src="12.gif" alt="Coding Animation" height="300px" width="450">
+</a>
 
-\</div>
+</div>
 
-\<hr>
+<hr>
 
-\<p align="center">
-\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Times+New+Roman&size=30&pause=1000&color=FF033E&center=true&vCenter=true&width=650&height=58&lines=Hey+%F0%9F%91%8B+I+am+Vivek+Kumar+Tiwari;Full+Stack+Web+Developer;Building+Modern+Web+Applications;React+%7C+Next.js+%7C+PHP+%7C+.NET](https://readme-typing-svg.herokuapp.com?font=Times+New+Roman\&size=30\&pause=1000\&color=FF033E\&center=true\&vCenter=true\&width=650\&height=58\&lines=Hey+%F0%9F%91%8B+I+am+Vivek+Kumar+Tiwari;Full+Stack+Web+Developer;Building+Modern+Web+Applications;React+%7C+Next.js+%7C+PHP+%7C+.NET)" alt="Typing SVG">
-\</a>
-\</p>
+<p align="center">
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.herokuapp.com?font=Times+New+Roman&size=30&pause=1000&color=FF033E&center=true&vCenter=true&width=650&height=58&lines=Hey+%F0%9F%91%8B+I+am+Vivek+Kumar+Tiwari;Full+Stack+Web+Developer;Building+Modern+Web+Applications;React+%7C+Next.js+%7C+PHP+%7C+.NET" alt="Typing SVG">
+</a>
+</p>
 
-\<hr>
+<hr>
 
-## ✨ About Me ❤️
+<h2>✨ About Me ❤️</h2>
 
-\<h4>👋 Hello! I am \<b>Vivek Kumar Tiwari\</b>, a passionate Full Stack Web Developer and Project Head from Delhi, India.\</h4>
+<h4>👋 Hello! I am <b>Vivek Kumar Tiwari</b>, a passionate Full Stack Web Developer and Project Head from Delhi, India.</h4>
 
-\<h4>💻 I have 1+ year of professional production experience building and maintaining 11+ live web applications, responsive websites, secure admin panels, and RESTful APIs.\</h4>
+<h4>💻 I have 1+ year of professional production experience building and maintaining 11+ live web applications, responsive websites, secure admin panels, and RESTful APIs.</h4>
 
-\<h4>🚀 I specialize in frontend and backend development using React.js, Next.js, JavaScript, PHP, .NET Web API, and MySQL.\</h4>
+<h4>🚀 I specialize in frontend and backend development using React.js, Next.js, JavaScript, PHP, .NET Web API, and MySQL.</h4>
 
-\<h4>⚙️ My experience includes REST API development, Stripe and Razorpay payment integrations, JWT authentication, Role-Based Access Control (RBAC), database management, and production deployments.\</h4>
+<h4>⚙️ My experience includes REST API development, Stripe and Razorpay payment integrations, JWT authentication, Role-Based Access Control (RBAC), database management, and production deployments.</h4>
 
-\<h4>🏢 Currently working as a \<b>Full Stack Web Developer at Oaky Web Pvt. Ltd., Noida.\</b>\</h4>
+<h4>🏢 Currently working as a <b>Full Stack Web Developer at Oaky Web Pvt. Ltd., Noida.</b></h4>
 
-\<h4>🌱 I am always curious to learn new technologies, improve my development skills, and build innovative digital solutions.\</h4>
+<h4>🌱 I am always curious to learn new technologies, improve my development skills, and build innovative digital solutions.</h4>
 
-\<hr>
+<hr>
 
-## 💼 Professional Experience
+<h2>💼 Professional Experience</h2>
 
-### Full Stack Web Developer
+<h3>Full Stack Web Developer</h3>
 
-**Oaky Web Pvt. Ltd. – Noida, Uttar Pradesh**
+<b>Oaky Web Pvt. Ltd. – Noida, Uttar Pradesh</b>
 
-📅 November 2026 – Present
+<p>📅 November 2026 – Present</p>
 
-- Developing and maintaining client-facing websites and admin panels.
-- Building responsive interfaces using React, Next.js, and Tailwind CSS.
-- Integrating .NET Web API and PHP/MySQL backends.
-- Implementing Stripe and Razorpay payment gateways.
-- Developing secure authentication and role-based access systems.
-- Managing cPanel and Vercel deployments.
+<ul>
+<li>Developing and maintaining client-facing websites and admin panels.</li>
+<li>Building responsive interfaces using React, Next.js, and Tailwind CSS.</li>
+<li>Integrating .NET Web API and PHP/MySQL backends.</li>
+<li>Implementing Stripe and Razorpay payment gateways.</li>
+<li>Developing secure authentication and role-based access systems.</li>
+<li>Managing cPanel and Vercel deployments.</li>
+</ul>
 
-\<hr>
+<hr>
 
-## 🔗 Profile Links ✨
+<h2>🔗 Profile Links ✨</h2>
 
-\<div align="center">
-\<a href="#">
-\<img src="13.gif" alt="Profile Links Animation">
-\</a>
-\</div>
+<div align="center">
 
-\<br>
+<a href="#">
+<img src="13.gif" alt="Profile Links Animation">
+</a>
 
-\<table align="center">
-\<thead>
-\<tr>
-\<th>Resume\</th>
-\<th>LinkedIn\</th>
-\<th>Portfolio\</th>
-\</tr>
-\</thead>
-\<tbody>
-\<tr>
-\<td align="center">
-\<a href="[https://drive.google.com/file/d/1Z4y0z2-oo5bR-QvRP4A-hih2kJEKLfS7/view?usp=sharing](https://drive.google.com/file/d/1Z4y0z2-oo5bR-QvRP4A-hih2kJEKLfS7/view?usp=sharing)">
-\<img src="[https://img.shields.io/badge/MY_RESUME-E75480?style=for-the-badge&logo=googledrive&logoColor=white](https://img.shields.io/badge/MY_RESUME-E75480?style=for-the-badge\&logo=googledrive\&logoColor=white)">
-\</a>
-\</td>
-\<td align="center">
-\<a href="[https://www.linkedin.com/in/vivek-tiwari-5ab4a4273/](https://www.linkedin.com/in/vivek-tiwari-5ab4a4273/)">
-\<img src="[https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)">
-\</a>
-\</td>
-\<td align="center">
-\<a href="[https://vivektiwariportfolio-seven.vercel.app/](https://vivektiwariportfolio-seven.vercel.app/)">
-\<img src="[https://img.shields.io/badge/MY_PORTFOLIO-18A303?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/MY_PORTFOLIO-18A303?style=for-the-badge\&logo=vercel\&logoColor=white)">
-\</a>
-\</td>
-\</tr>
-\</tbody>
-\</table>
+</div>
 
-\<hr>
+<br>
 
-## 🚀 Featured Projects
+<table align="center">
+<thead>
+<tr>
+<th>Resume</th>
+<th>LinkedIn</th>
+<th>Portfolio</th>
+</tr>
+</thead>
 
-### 1. Construction Customer Service Platform (UK)
+<tbody>
+<tr>
 
-**Tech Stack:** React, Next.js, .NET Web API, Swagger, REST APIs, Payment Gateway, RBAC
+<td align="center">
+<a href="https://drive.google.com/file/d/1Z4y0z2-oo5bR-QvRP4A-hih2kJEKLfS7/view?usp=sharing">
+<img src="https://img.shields.io/badge/MY_RESUME-E75480?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume">
+</a>
+</td>
 
-- Developed a full-stack customer-facing website.
-- Built a secure role-based admin dashboard.
-- Integrated online payment gateway and webhook processing.
-- Designed and integrated RESTful APIs.
-- Implemented customer ticket management and CMS workflows.
+<td align="center">
+<a href="https://www.linkedin.com/in/vivek-tiwari-5ab4a4273/">
+<img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+</td>
 
-🔗 **Project Links:**
+<td align="center">
+<a href="https://vivektiwariportfolio-seven.vercel.app/">
+<img src="https://img.shields.io/badge/MY_PORTFOLIO-18A303?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
+</a>
+</td>
 
-- [Live Website](https://constructioncustomerservice.co.uk/)
-- [Admin Panel](https://pro.constructioncustomerservice.co.uk/)
-- [Swagger API](https://csapi.constructioncustomerservice.co.uk/)
+</tr>
+</tbody>
+</table>
 
-### 2. INCLEN Trust International
+<hr>
 
-**Tech Stack:** WordPress, PHP, MySQL
+<h2>🚀 Featured Projects</h2>
 
-- Developed and maintained a secure administrative management portal.
-- Implemented role-based access control.
-- Managed MySQL database operations.
-- Worked on content publishing workflows.
+<h3>1. Construction Customer Service Platform (UK)</h3>
 
-### 3. Indian Foundry Congress (IFC)
+<b>Tech Stack:</b> React, Next.js, .NET Web API, Swagger, REST APIs, Payment Gateway, RBAC
 
-**Tech Stack:** React, JavaScript, PHP, MySQL
+<ul>
+<li>Developed a full-stack customer-facing website.</li>
+<li>Built a secure role-based admin dashboard.</li>
+<li>Integrated online payment gateway and webhook processing.</li>
+<li>Designed and integrated RESTful APIs.</li>
+<li>Implemented customer ticket management and CMS workflows.</li>
+</ul>
 
-- Developed a dynamic administrative control panel.
-- Worked on attendee and exhibitor management.
-- Implemented content administration features.
-- Supported operational coordination workflows.
+🔗 <b>Project Links:</b>
 
-🔗 [Live Website](https://www.ifcindia.net/)
+- <a href="https://constructioncustomerservice.co.uk/">Live Website</a>
+- <a href="https://pro.constructioncustomerservice.co.uk/">Admin Panel</a>
+- <a href="https://csapi.constructioncustomerservice.co.uk/">Swagger API</a>
 
-### 4. Dr. Manisha Gupta Healthcare
+<h3>2. INCLEN Trust International</h3>
 
-**Tech Stack:** PHP, MySQL, HTML, CSS, JavaScript
+<b>Tech Stack:</b> WordPress, PHP, MySQL
 
-- Developed a responsive healthcare website.
-- Built a custom PHP administrative dashboard.
-- Implemented contact and appointment enquiry workflows.
-- Integrated MySQL database operations.
-- Managed cPanel server deployment.
+<ul>
+<li>Developed and maintained a secure administrative management portal.</li>
+<li>Implemented role-based access control.</li>
+<li>Managed MySQL database operations.</li>
+<li>Worked on content publishing workflows.</li>
+</ul>
 
-🔗 [Live Website](https://www.drmanishagupta.in/)
+<h3>3. Indian Foundry Congress (IFC)</h3>
 
-### 5. SPCTT 2026 Admin Portal
+<b>Tech Stack:</b> React, JavaScript, PHP, MySQL
 
-**Tech Stack:** React, Next.js, Node.js, Express, JWT, Swagger
+<ul>
+<li>Developed a dynamic administrative control panel.</li>
+<li>Worked on attendee and exhibitor management.</li>
+<li>Implemented content administration features.</li>
+<li>Supported operational coordination workflows.</li>
+</ul>
 
-- Developed a secure role-based admin dashboard.
-- Implemented JWT authentication.
-- Built user management functionality.
-- Integrated Node.js Express REST APIs.
-- Deployed the application using Vercel.
+🔗 <a href="https://www.ifcindia.net/">Live Website</a>
 
-\<hr>
+<h3>4. Dr. Manisha Gupta Healthcare</h3>
 
-## 💻 Tech Stack
+<b>Tech Stack:</b> PHP, MySQL, HTML, CSS, JavaScript
 
-\<div align="center">
-\<a href="#">
-\<img src="15.gif" alt="Developer Animation" height="300px">
-\</a>
-\</div>
+<ul>
+<li>Developed a responsive healthcare website.</li>
+<li>Built a custom PHP administrative dashboard.</li>
+<li>Implemented contact and appointment enquiry workflows.</li>
+<li>Integrated MySQL database operations.</li>
+<li>Managed cPanel server deployment.</li>
+</ul>
 
-\<br>
+🔗 <a href="https://www.drmanishagupta.in/">Live Website</a>
 
-### 🎨 Frontend Development
+<h3>5. SPCTT 2026 Admin Portal</h3>
 
-\<div align="center">
+<b>Tech Stack:</b> React, Next.js, Node.js, Express, JWT, Swagger
 
-\<img src="[https://skillicons.dev/icons?i=html,css,js,react,nextjs,bootstrap,tailwind,jquery&theme=dark](https://skillicons.dev/icons?i=html,css,js,react,nextjs,bootstrap,tailwind,jquery\&theme=dark)" />
+<ul>
+<li>Developed a secure role-based admin dashboard.</li>
+<li>Implemented JWT authentication.</li>
+<li>Built user management functionality.</li>
+<li>Integrated Node.js Express REST APIs.</li>
+<li>Deployed the application using Vercel.</li>
+</ul>
 
-\</div>
+<hr>
 
-### ⚙️ Backend Development
+<h2>💻 Tech Stack</h2>
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=php,dotnet,nodejs,express&theme=dark](https://skillicons.dev/icons?i=php,dotnet,nodejs,express\&theme=dark)" />
+<a href="#">
+<img src="15.gif" alt="Developer Animation" height="300px">
+</a>
 
-\</div>
+</div>
 
-### 🗄️ Database
+<br>
 
-\<div align="center">
+<h3>🎨 Frontend Development</h3>
 
-\<img src="[https://skillicons.dev/icons?i=mysql,mongodb&theme=dark](https://skillicons.dev/icons?i=mysql,mongodb\&theme=dark)" />
+<div align="center">
 
-\</div>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,bootstrap,tailwind,jquery&theme=dark" />
 
-### 🔐 Payments & Security
+</div>
 
-\<div align="center">
+<h3>⚙️ Backend Development</h3>
 
-\<img src="[https://skillicons.dev/icons?i=postman&theme=dark](https://skillicons.dev/icons?i=postman\&theme=dark)" />
+<div align="center">
 
-\<br>\<br>
+<img src="https://skillicons.dev/icons?i=php,dotnet,nodejs,express&theme=dark" />
 
-\<img src="[https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge\&logo=stripe\&logoColor=white)">
-\<img src="[https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge](https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge)">
-\<img src="[https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white](https://img.shields.io/badge/JWT-000000?style=for-the-badge\&logo=jsonwebtokens\&logoColor=white)">
-\<img src="[https://img.shields.io/badge/RBAC-00897B?style=for-the-badge](https://img.shields.io/badge/RBAC-00897B?style=for-the-badge)">
-\<img src="[https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge\&logo=swagger\&logoColor=black)">
+</div>
 
-\</div>
+<h3>🗄️ Database</h3>
 
-### 🛠️ Tools & Deployment
+<div align="center">
 
-\<div align="center">
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
 
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,vercel,wordpress&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,vercel,wordpress\&theme=dark)" />
+</div>
 
-\<br>\<br>
+<h3>🔐 Payments & Security</h3>
 
-\<img src="[https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white](https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge\&logo=cpanel\&logoColor=white)">
+<div align="center">
 
-\</div>
+<img src="https://skillicons.dev/icons?i=postman&theme=dark" />
 
-\<hr>
+<br><br>
 
-## 📊 GitHub Statistics
+<img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white">
+<img src="https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge">
+<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white">
+<img src="https://img.shields.io/badge/RBAC-00897B?style=for-the-badge">
+<img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black">
 
-\<div align="center">
+</div>
 
-\<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=vivek8620&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=vivek8620\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)">
+<h3>🛠️ Tools & Deployment</h3>
 
-\<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=vivek8620&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=vivek8620\&layout=compact\&theme=tokyonight\&hide_border=true)">
+<div align="center">
 
-\<br>\<br>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,wordpress&theme=dark" />
 
-\<img src="[https://streak-stats.demolab.com?user=vivek8620&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=vivek8620\&theme=tokyonight\&hide_border=true)">
+<br><br>
 
-\</div>
+<img src="https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white">
 
-\<hr>
+</div>
 
-## 🎓 Education & Certifications
+<hr>
 
-- 🎓 **Bachelor of Computer Applications (BCA)** – IGNOU
-- 📜 **MERN Full Stack Development** – Ducat IT Training School, Noida (Feb 2023 – Feb 2024)
-- 📜 **ADCA** – Advance Diploma in Computer Application
-- 🏆 **11+ Live Production Web Applications** Delivered & Maintained
+<h2>📊 GitHub Statistics</h2>
 
-\<hr>
+<div align="center">
 
-## ⚡ Hobbies & Interests
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=vivek8620&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats">
 
-1. 💻 Coding and exploring new technologies.
-2. 🚀 Building innovative web applications.
-3. 🎧 Listening to music.
-4. 🤝 Interacting with new people and learning from their experiences.
-5. 🌱 Continuously improving technical and professional skills.
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivek8620&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages">
 
-\<hr>
+<br><br>
 
-## 📬 Connect With Me
+<img src="https://streak-stats.demolab.com?user=vivek8620&theme=tokyonight&hide_border=true" alt="GitHub Streak">
 
-\<div align="center">
+</div>
 
-\<a href="[https://github.com/vivek8620](https://github.com/vivek8620)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)">
-\</a>
+<hr>
 
-\<a href="[https://www.linkedin.com/in/vivek-tiwari-5ab4a4273/](https://www.linkedin.com/in/vivek-tiwari-5ab4a4273/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"> \</a>
+<h2>🎓 Education & Certifications</h2>
 
-\<a href="[https://vivektiwariportfolio-seven.vercel.app/](https://vivektiwariportfolio-seven.vercel.app/)"> \<img src="[https://img.shields.io/badge/Portfolio-18A303?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-18A303?style=for-the-badge\&logo=vercel\&logoColor=white)"> \</a>
+<ul>
+<li>🎓 <b>Bachelor of Computer Applications (BCA)</b> – IGNOU</li>
+<li>📜 <b>MERN Full Stack Development</b> – Ducat IT Training School, Noida (Feb 2023 – Feb 2024)</li>
+<li>📜 <b>ADCA</b> – Advance Diploma in Computer Application</li>
+<li>🏆 <b>11+ Live Production Web Applications</b> Delivered & Maintained</li>
+</ul>
 
-\<a href="mailto\:tvivek2021\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"> \</a>
+<hr>
 
-\<br>\<br>
+<h2>⚡ Hobbies & Interests</h2>
+
+<ol>
+<li>💻 Coding and exploring new technologies.</li>
+<li>🚀 Building innovative web applications.</li>
+<li>🎧 Listening to music.</li>
+<li>🤝 Interacting with new people and learning from their experiences.</li>
+<li>🌱 Continuously improving technical and professional skills.</li>
+</ol>
+
+<hr>
+
+<h2>📬 Connect With Me</h2>
+
+<div align="center">
+
+<a href="https://github.com/vivek8620">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</a>
+
+<a href="https://www.linkedin.com/in/vivek-tiwari-5ab4a4273/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+
+<a href="https://vivektiwariportfolio-seven.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-18A303?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
+</a>
+
+<a href="mailto:tvivek2021@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+</a>
+
+<br><br>
 
 📍 Delhi, India
 
-📧 [tvivek2021@gmail.com](mailto\:tvivek2021@gmail.com)
+📧 tvivek2021@gmail.com
 
-\</div>
+</div>
 
-\<hr>
+<hr>
 
-\<h2 align="center">🙂 THANK YOU FOR VISITING MY PROFILE 🙂\</h2>
+<h2 align="center">🙂 THANK YOU FOR VISITING MY PROFILE 🙂</h2>
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Times+New+Roman&size=22&pause=1000&color=FF033E&center=true&vCenter=true&width=600&height=50&lines=Code+%7C+Create+%7C+Innovate+%7C+Repeat;Let](https://readme-typing-svg.herokuapp.com?font=Times+New+Roman\&size=22\&pause=1000\&color=FF033E\&center=true\&vCenter=true\&width=600\&height=50\&lines=Code+%7C+Create+%7C+Innovate+%7C+Repeat;Let)'s+Build+Something+Amazing+Together!" alt="Thank You">
+<img src="https://readme-typing-svg.herokuapp.com?font=Times+New+Roman&size=22&pause=1000&color=FF033E&center=true&vCenter=true&width=600&height=50&lines=Code+%7C+Create+%7C+Innovate+%7C+Repeat;Lets+Build+Something+Amazing+Together!" alt="Thank You">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=100\&section=footer)" width="100%">
+<br>
 
-**⭐ If you like my work, don't forget to star my repositories!**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%">
 
-\</div>
+<br>
+
+<b>⭐ If you like my work, don't forget to star my repositories!</b>
+
+</div>
